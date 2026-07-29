@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Nazir"
+    given-names: "Abid"
+    orcid: "https://orcid.org/my-orcid?orcid=0000-0003-4702-423X"
+title: "Canopy Height Aggregation"
+version: "1.0.0"
+date-released: "2026-07-28"
